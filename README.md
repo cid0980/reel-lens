@@ -1,4 +1,4 @@
-# see_reel
+# reel-lens
 
 A free, local tool that lets an AI agent with image vision "watch" a public reel or local video file.
 
